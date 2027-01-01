@@ -1,7 +1,7 @@
 {
-  "versionCode": 69,
-  "versionName": "2.90.13",
-  "url": "https://github.com/nsshuvo983/NS-IPTV/releases/download/2.90.13/NS.IPTV.2.90.13.apk",
+  "versionCode": 70,
+  "versionName": "2.90.14",
+  "url": "https://github.com/nsshuvo983/NS-IPTV/releases/download/2.90.13/NS.IPTV.2.90.14.apk",
   "notes": "Crash fix, notun playlist popup, ping check remove.",
   "force": false
 }
