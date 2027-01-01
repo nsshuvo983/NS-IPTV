@@ -1,7 +1,7 @@
 {
-  "versionCode": 60,
-  "versionName": "2.90.5",
-  "url": "https://github.com/nsshuvo983/NS-IPTV/releases/download/v2.90.3/NS.IPTV_2.90.5.apk",
-  "notes": "First-run playlist popup fix, playlist button moved to right menu.",
+  "versionCode": 69,
+  "versionName": "2.90.13",
+  "url": "https://github.com/nsshuvo983/NS-IPTV/releases/download/2.90.13/NS.IPTV.2.90.13.apk",
+  "notes": "Crash fix, notun playlist popup, ping check remove.",
   "force": false
 }
